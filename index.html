@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="container my-5">
+        <h1 class="display-5 py-5 px-3 bg-dark text-light rouded">Produtos em estoque</h1>
+    
+        <div class="row">
+            <div class="col-md-8 my-3 d-flex align-items-center">
+                <input type="text" id="txtBuscar" name="" class="form-control" placeholder="Digite o produto desejado" required>
+                <button class="btn btn-dark ms-2" id="btnBuscar">Buscar</button>
+            </div>
+        
+            <div class="col-md-4 my-3">
+                <select name="filtroCategoria" id="filtroCategoria" class="form-select">
+                    <option value="todos">Todos</option>
+                </select>
+            </div>
+
+            <main class="my-3 p-3 row" id="gridProdutos"></main>
+        </div>
+    </div>
+
+    <script type="module" src="./js/montarFront.js"></script>
+</body>
+</html>
